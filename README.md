@@ -1,9 +1,8 @@
-<<<<<<< HEAD
-\# 📊 Superstore Sales KPI Dashboard
+# 📊 Superstore Sales KPI Dashboard
 
 
 
-\## Overview
+## Overview
 
 
 
@@ -11,7 +10,7 @@ This project is an interactive Sales KPI Dashboard built using Streamlit, Pandas
 
 
 
-\## Features
+## Features
 
 
 
